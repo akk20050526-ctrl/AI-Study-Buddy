@@ -1,0 +1,60 @@
+/* Dashboard cards */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #151F32;
+    border-radius: 18px;
+    transition: all 0.3s ease;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: #3B82F6;
+    box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #2563EB, #4F46E5);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    min-height: 45px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #3B82F6, #6366F1);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+}
+
+/* Main title */
+h1 {
+    background: linear-gradient(90deg, #60A5FA, #A78BFA);
+    background-clip: text;
+    color: transparent;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* Performance metrics */
+div[data-testid="stMetric"] {
+    background-color: #151F32;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #293951;
+}
+
+/* Input fields */
+div[data-baseweb="input"] {
+    border-radius: 12px;
+}
+
+/* Page spacing */
+.block-container {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
